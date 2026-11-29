@@ -26,3 +26,35 @@ footer { padding: 0 0 32px; font-size: .95rem; }
 footer p { margin: 0; } a { color: var(--gold); text-underline-offset: 4px; }
 a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 @media (max-width: 480px) { main { padding: 0 16px; } .hero { padding-top: 32px; } .star { font-size: 1rem; } }
+
+.materials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.materials a {
+  display: block;
+  flex: 1 1 220px;
+  max-width: 310px;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 16px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+.materials a:hover { background: #ffe08a; }
+.materials small {
+  display: block;
+  margin-top: 5px;
+  font-size: .8rem;
+  font-weight: 400;
+}
+@media (max-width: 480px) {
+  .materials { flex-direction: column; }
+  .materials a { flex: auto; max-width: none; }
+}
