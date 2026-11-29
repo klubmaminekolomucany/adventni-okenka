@@ -58,3 +58,27 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
   .materials { flex-direction: column; }
   .materials a { flex: auto; max-width: none; }
 }
+
+/* Zlaté hvězdičky v pozadí */
+body { position: relative; isolation: isolate; min-height: 100vh; }
+main { position: relative; z-index: 1; }
+.starfield { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.starfield span { position: absolute; left: var(--x); top: var(--y); font-size: var(--s); opacity: var(--o); color: var(--gold); line-height: 1; transform: translate(-50%, -50%); }
+.materials a > span { display: block; font-weight: 800; text-transform: uppercase; letter-spacing: .065em; }
+.hero .star { opacity: .9; }
+.hero::before, .hero::after { position: absolute; color: var(--gold); pointer-events: none; font-size: 1.2rem; }
+.hero::before { content: '✦'; top: 23%; left: 8%; }
+.hero::after { content: '✧'; bottom: 8%; right: 9%; }
+@media (max-width: 600px) {
+  .starfield span { font-size: calc(var(--s) * .6); opacity: .55; }
+  .hero::before, .hero::after { font-size: .8rem; }
+}
+
+/* Logo spolku */
+.club-logo {
+  display: block;
+  width: 84px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 12px;
+}

@@ -9,6 +9,25 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="starfield" aria-hidden="true">
+    <span style="--x:4%;--y:4%;--s:1.8rem;--o:0.9">✦</span>
+    <span style="--x:12%;--y:12%;--s:0.8rem;--o:0.8">✧</span>
+    <span style="--x:88%;--y:5%;--s:1.3rem;--o:0.9">✦</span>
+    <span style="--x:96%;--y:14%;--s:2rem;--o:0.9">✦</span>
+    <span style="--x:6%;--y:24%;--s:1.2rem;--o:0.8">✧</span>
+    <span style="--x:15%;--y:30%;--s:0.7rem;--o:0.8">✦</span>
+    <span style="--x:92%;--y:28%;--s:1.1rem;--o:0.8">✦</span>
+    <span style="--x:3%;--y:43%;--s:1.7rem;--o:0.9">✦</span>
+    <span style="--x:95%;--y:45%;--s:0.8rem;--o:0.8">✧</span>
+    <span style="--x:8%;--y:56%;--s:1rem;--o:0.8">✦</span>
+    <span style="--x:92%;--y:60%;--s:1.7rem;--o:0.9">✦</span>
+    <span style="--x:4%;--y:70%;--s:0.8rem;--o:0.8">✧</span>
+    <span style="--x:96%;--y:76%;--s:1.4rem;--o:0.9">✦</span>
+    <span style="--x:12%;--y:83%;--s:1.5rem;--o:0.8">✦</span>
+    <span style="--x:88%;--y:88%;--s:0.9rem;--o:0.8">✧</span>
+    <span style="--x:5%;--y:95%;--s:1.2rem;--o:0.9">✦</span>
+    <span style="--x:96%;--y:96%;--s:1.6rem;--o:0.9">✦</span>
+  </div>
   <main>
     <header class="hero">
       <span class="star star-one" aria-hidden="true">✦</span>
@@ -26,11 +45,11 @@
     </section>
     <nav class="materials" aria-label="Materiály ke stažení">
       <a href="files/mapka.pdf" target="_blank" rel="noopener">
-        🗺️ Mapka okének
+        <span>Mapka okének</span>
         <small>PDF k zobrazení a stažení</small>
       </a>
       <a href="files/pranicko.pdf" target="_blank" rel="noopener">
-        💌 Vánoční přáníčko
+        <span>Vánoční přáníčko</span>
         <small>PDF k vytištění</small>
       </a>
     </nav>
@@ -42,6 +61,7 @@
       <p class="date">24. prosince 2026</p>
     </section>
     <footer>
+      <img class="club-logo" src="images/logo.png" alt="Logo Klubu maminek Olomučany">
       <p>Krásný advent vám přeje</p>
       <a href="https://www.facebook.com/klubmaminekolomucany">Klub maminek Olomučany, z. s.</a>
     </footer>
