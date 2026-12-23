@@ -1,70 +1,120 @@
 <!doctype html>
 <html lang="cs">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172940">
-  <meta name="description" content="Adventní okénka Olomučany 2026 – 24 okének, 24 slov a jedna vánoční písnička.">
-  <title>Adventní okénka | Olomučany 2026</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="starfield" aria-hidden="true">
-    <span style="--x:4%;--y:4%;--s:1.8rem;--o:0.9">✦</span>
-    <span style="--x:12%;--y:12%;--s:0.8rem;--o:0.8">✧</span>
-    <span style="--x:88%;--y:5%;--s:1.3rem;--o:0.9">✦</span>
-    <span style="--x:96%;--y:14%;--s:2rem;--o:0.9">✦</span>
-    <span style="--x:6%;--y:24%;--s:1.2rem;--o:0.8">✧</span>
-    <span style="--x:15%;--y:30%;--s:0.7rem;--o:0.8">✦</span>
-    <span style="--x:92%;--y:28%;--s:1.1rem;--o:0.8">✦</span>
-    <span style="--x:3%;--y:43%;--s:1.7rem;--o:0.9">✦</span>
-    <span style="--x:95%;--y:45%;--s:0.8rem;--o:0.8">✧</span>
-    <span style="--x:8%;--y:56%;--s:1rem;--o:0.8">✦</span>
-    <span style="--x:92%;--y:60%;--s:1.7rem;--o:0.9">✦</span>
-    <span style="--x:4%;--y:70%;--s:0.8rem;--o:0.8">✧</span>
-    <span style="--x:96%;--y:76%;--s:1.4rem;--o:0.9">✦</span>
-    <span style="--x:12%;--y:83%;--s:1.5rem;--o:0.8">✦</span>
-    <span style="--x:88%;--y:88%;--s:0.9rem;--o:0.8">✧</span>
-    <span style="--x:5%;--y:95%;--s:1.2rem;--o:0.9">✦</span>
-    <span style="--x:96%;--y:96%;--s:1.6rem;--o:0.9">✦</span>
-  </div>
-  <main>
-    <header class="hero">
-      <span class="star star-one" aria-hidden="true">✦</span>
-      <span class="star star-two" aria-hidden="true">✧</span>
-      <span class="star star-three" aria-hidden="true">✦</span>
-      <h1>Adventní okénka</h1>
-      <p class="subtitle">Olomučany 2026</p>
-      <img class="windows" src="images/okenka.png" width="1536" height="1024" alt="Osm rozsvícených vánočně nazdobených okének">
-      <p class="tagline">24 okének · 24 slov · jedna vánoční písnička</p>
-    </header>
-    <section class="welcome">
-      <h2>Vítejte na našem adventním putování!</h2>
-      <p>Od 1. do 24. prosince se v Olomučanech každý den rozzáří jedno adventní okénko. U každého najdete slovo, které patří do textu naší vánoční písničky.</p>
-      <p>Užijte si společné procházky a kouzlo předvánočního času.</p>
-    </section>
-    <nav class="materials" aria-label="Materiály ke stažení">
-      <a href="files/mapa.pdf" target="_blank" rel="noopener">
-        <span>Mapka okének</span>
-        <small>PDF k zobrazení a stažení</small>
-      </a>
-      <a href="files/prani.pdf" target="_blank" rel="noopener">
-        <span>Vánoční přáníčko</span>
-        <small>PDF k vytištění</small>
-      </a>
-    </nav>
-    <!-- Na Štědrý den nahraď obsah této sekce videem. -->
-    <section class="surprise" id="prekvapeni" aria-labelledby="surprise-title">
-      <span class="sparkle" aria-hidden="true">✦</span>
-      <h2 id="surprise-title">Vánoční překvapení</h2>
-      <p>Na Štědrý den se zde objeví vánoční překvapení.<br>Už se těšíte?</p>
-      <p class="date">24. prosince 2026</p>
-    </section>
-    <footer>
-      <img class="club-logo" src="images/logo.png" alt="Logo Klubu maminek Olomučany">
-      <p>Krásný advent vám přeje</p>
-      <a href="https://www.facebook.com/klubmaminekolomucany">Klub maminek Olomučany, z. s.</a>
-    </footer>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#172940" />
+    <meta
+      name="description"
+      content="Adventní okénka Olomučany 2026 – 24 okének, 24 slov a jedna vánoční písnička."
+    />
+    <title>Adventní okénka | Olomučany 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="starfield" aria-hidden="true">
+      <span style="--x: 4%; --y: 4%; --s: 1.8rem; --o: 0.9">✦</span>
+      <span style="--x: 12%; --y: 12%; --s: 0.8rem; --o: 0.8">✧</span>
+      <span style="--x: 88%; --y: 5%; --s: 1.3rem; --o: 0.9">✦</span>
+      <span style="--x: 96%; --y: 14%; --s: 2rem; --o: 0.9">✦</span>
+      <span style="--x: 6%; --y: 24%; --s: 1.2rem; --o: 0.8">✧</span>
+      <span style="--x: 15%; --y: 30%; --s: 0.7rem; --o: 0.8">✦</span>
+      <span style="--x: 92%; --y: 28%; --s: 1.1rem; --o: 0.8">✦</span>
+      <span style="--x: 3%; --y: 43%; --s: 1.7rem; --o: 0.9">✦</span>
+      <span style="--x: 95%; --y: 45%; --s: 0.8rem; --o: 0.8">✧</span>
+      <span style="--x: 8%; --y: 56%; --s: 1rem; --o: 0.8">✦</span>
+      <span style="--x: 92%; --y: 60%; --s: 1.7rem; --o: 0.9">✦</span>
+      <span style="--x: 4%; --y: 70%; --s: 0.8rem; --o: 0.8">✧</span>
+      <span style="--x: 96%; --y: 76%; --s: 1.4rem; --o: 0.9">✦</span>
+      <span style="--x: 12%; --y: 83%; --s: 1.5rem; --o: 0.8">✦</span>
+      <span style="--x: 88%; --y: 88%; --s: 0.9rem; --o: 0.8">✧</span>
+      <span style="--x: 5%; --y: 95%; --s: 1.2rem; --o: 0.9">✦</span>
+      <span style="--x: 96%; --y: 96%; --s: 1.6rem; --o: 0.9">✦</span>
+    </div>
+    <main>
+      <header class="hero">
+        <span class="star star-one" aria-hidden="true">✦</span>
+        <span class="star star-two" aria-hidden="true">✧</span>
+        <span class="star star-three" aria-hidden="true">✦</span>
+        <h1>Adventní okénka</h1>
+        <p class="subtitle">Olomučany 2026</p>
+        <p class="tagline">24 okének · 24 slov · jedna vánoční písnička</p>
+        <span class="star" style="top: 8%; left: 18%">✧</span>
+        <span class="star" style="top: 12%; right: 12%">✦</span>
+        <span class="star" style="top: 45%; left: 5%">✦</span>
+        <span class="star" style="top: 55%; right: 5%">✧</span>
+        <span class="star" style="bottom: 5%; left: 18%">✧</span>
+        <span class="star" style="bottom: 8%; right: 22%">✦</span>
+      </header>
+      <section
+        class="surprise"
+        id="prekvapeni"
+        aria-labelledby="surprise-title"
+      >
+        <span class="sparkle" aria-hidden="true">✦</span>
+        <h2 id="surprise-title">Naše vánoční písnička</h2>
+        <p>
+          Nastal čas odhalit slíbené vánoční překvapení. Pohodlně se usaďte a
+          poslechněte si naši olomučanskou koledu!
+        </p>
+        <div class="video-container">
+          <iframe
+            class="video"
+            title="Vánoční písnička – Adventní okénka Olomučany 2026"
+            src="https://player.vimeo.com/video/1257079175?h=472f1fb45c"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="
+              autoplay;
+              fullscreen;
+              picture-in-picture;
+              clipboard-write;
+              encrypted-media;
+              web-share;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+      <section class="welcome">
+        <h2>Poděkování</h2>
+        <p>
+          Velké poděkování patří <strong>manželům Danielovým</strong> za pomoc s
+          doladěním textu a vytvořením hudební podoby naší vánoční písničky a
+          stejně tak <strong>manželům Kubíkovým</strong>
+          za čas a energii věnované tvorbě videoklipu.
+        </p>
+
+        <p>
+          Děkujeme také všem, kteří s nadšením připravili a nazdobili adventní
+          okénka, i všem malým a velkým objevitelům, kteří se za nimi vydali.
+        </p>
+
+        <p>
+          Přejeme vám krásné a pohodové Vánoce plné radosti a společných chvil.
+        </p>
+      </section>
+      <nav class="materials" aria-label="Materiály ke stažení">
+        <a href="files/mapa.pdf" target="_blank" rel="noopener">
+          <span>Mapka okének</span>
+          <small>PDF k zobrazení a stažení</small>
+        </a>
+        <a href="files/prani.pdf" target="_blank" rel="noopener">
+          <span>KOMPLETNÍ PŘÁNÍČKO</span>
+
+          <small>Se všemi slovy vánoční písničky</small>
+        </a>
+      </nav>
+      <footer>
+        <img
+          class="club-logo"
+          src="images/logo.png"
+          alt="Logo Klubu maminek Olomučany"
+        />
+        <p>Krásné Vánoce vám přeje</p>
+        <a href="https://klubmaminekolomucany.github.io"
+          >Klub maminek Olomučany, z. s.</a
+        >
+      </footer>
+    </main>
+  </body>
 </html>
